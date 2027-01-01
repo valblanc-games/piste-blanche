@@ -1,4 +1,4 @@
-# Construit l'appli sur un Mac, la lance sur un iPhone simulé et garde deux captures.
+# Construit l'appli sur un Mac, la lance sur un iPhone simulé et garde des captures.
 # Se lance tout seul quand le code de l'appli change, ou à la demande (onglet « Actions »).
 name: Essai iPhone
 on:
@@ -7,32 +7,38 @@ on:
     branches: [main]
     paths: ["Sources/**", "Ressources/**", "www/**", "outils/**", "project.yml", ".github/workflows/essai.yml"]
 permissions:
-  contents: write  # pour ranger les captures dans la branche « captures »
+  contents: write  # pour ranger les captures dans une branche à part
 jobs:
   essai:
-    runs-on: macos-26-intel
-    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        mac: [macos-26, macos-26-intel]
+    runs-on: ${{ matrix.mac }}
+    # les Mac les plus rapides sont souvent tous pris : leur absence n'est pas un échec
+    continue-on-error: ${{ matrix.mac == 'macos-26' }}
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - name: XcodeGen
-        run: which xcodegen || brew install xcodegen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download -R yonaskolb/XcodeGen -p xcodegen.zip -D /tmp
+          unzip -q /tmp/xcodegen.zip -d /tmp
+          echo "/tmp/xcodegen/bin" >> "$GITHUB_PATH"
       - name: Fabriquer le projet Xcode
         run: xcodegen generate
       - name: Construire et lancer
+        timeout-minutes: 30
         run: bash outils/essai.sh
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: essai
-          path: essai
-          if-no-files-found: ignore
-      - name: Ranger les captures dans la branche « captures »
+      - name: Ranger les captures
         if: always()
         env:
           JETON: ${{ github.token }}
         run: |
           cd essai
-          git init -q -b captures
+          git init -q -b "captures-${{ matrix.mac }}"
           git add -A .
           git -c user.name=essai -c user.email=essai@users.noreply.github.com commit -qm "Captures du dernier essai"
-          git push -qf "https://x-access-token:${JETON}@github.com/${GITHUB_REPOSITORY}" captures
+          git push -qf "https://x-access-token:${JETON}@github.com/${GITHUB_REPOSITORY}" "captures-${{ matrix.mac }}"

@@ -1,0 +1,28 @@
+# Construit l'appli sur un Mac, la lance sur un iPhone simulé et garde deux captures.
+# Se lance tout seul quand le code de l'appli change, ou à la demande (onglet « Actions »).
+name: Essai iPhone
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["Sources/**", "Ressources/**", "www/**", "outils/**", "project.yml", ".github/workflows/essai.yml"]
+permissions:
+  contents: read
+jobs:
+  essai:
+    runs-on: macos-26
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: XcodeGen
+        run: which xcodegen || brew install xcodegen
+      - name: Fabriquer le projet Xcode
+        run: xcodegen generate
+      - name: Construire et lancer
+        run: bash outils/essai.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: essai
+          path: essai
+          if-no-files-found: ignore

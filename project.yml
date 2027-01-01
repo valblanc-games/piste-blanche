@@ -1,0 +1,64 @@
+# Recette du projet Xcode (fabriqué par XcodeGen pendant la construction dans le cloud).
+name: PisteBlanche
+options:
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  PisteBlanche:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+      - path: Ressources/Assets.xcassets
+      - path: Ressources/PrivacyInfo.xcprivacy
+        buildPhase: resources
+      - path: www
+        type: folder
+        buildPhase: resources
+    info:
+      path: Genere/Info.plist
+      properties:
+        CFBundleDisplayName: Piste blanche
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleDevelopmentRegion: fr
+        CFBundleLocalizations: [fr, en]
+        LSRequiresIPhoneOS: true
+        LSApplicationCategoryType: public.app-category.racing-games
+        LSSupportsGameMode: true
+        ITSAppUsesNonExemptEncryption: false
+        NSMotionUsageDescription: Pour diriger le véhicule en inclinant le téléphone, si tu choisis cette commande.
+        UILaunchScreen:
+          UIColorName: Fond
+        UIStatusBarHidden: true
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    entitlements:
+      path: Genere/PisteBlanche.entitlements
+      properties:
+        com.apple.developer.game-center: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: ch.valblanc.pisteblanche
+        PRODUCT_NAME: PisteBlanche
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SUPPORTS_MACCATALYST: NO
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+schemes:
+  PisteBlanche:
+    build:
+      targets:
+        PisteBlanche: all
+    archive:
+      config: Release

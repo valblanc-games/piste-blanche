@@ -1,0 +1,52 @@
+# Construction de l'appli sur un Mac dans le cloud (codemagic.io).
+# 1. « essai »  : vérifie que l'appli se construit et se lance, avec une capture. Sans compte Apple payant.
+# 2. « appstore » : construit la vraie appli, la signe et l'envoie dans App Store Connect.
+workflows:
+  essai:
+    name: 1 Essai sans compte Apple
+    max_build_duration: 30
+    instance_type: mac_mini_m2
+    environment:
+      xcode: latest
+    scripts:
+      - name: Fabriquer le projet Xcode
+        script: |
+          which xcodegen || brew install xcodegen
+          xcodegen generate
+      - name: Construire et lancer sur un iPhone simulé
+        script: bash outils/essai.sh
+    artifacts:
+      - essai/*
+
+  appstore:
+    name: 2 Envoi vers App Store Connect
+    max_build_duration: 40
+    instance_type: mac_mini_m2
+    integrations:
+      app_store_connect: cle-piste-blanche
+    environment:
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: ch.valblanc.pisteblanche
+      xcode: latest
+    scripts:
+      - name: Numéro de construction
+        script: |
+          N="${PROJECT_BUILD_NUMBER:-${BUILD_NUMBER:-1}}"
+          sed -i '' "s/CURRENT_PROJECT_VERSION: .*/CURRENT_PROJECT_VERSION: \"$N\"/" project.yml
+      - name: Fabriquer le projet Xcode
+        script: |
+          which xcodegen || brew install xcodegen
+          xcodegen generate
+      - name: Signature
+        script: xcode-project use-profiles
+      - name: Construire
+        script: xcode-project build-ipa --project "PisteBlanche.xcodeproj" --scheme "PisteBlanche"
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: false
+        submit_to_app_store: false

@@ -1,0 +1,4 @@
+Piste blanche. Tous droits réservés.
+Le code est visible pour pouvoir construire l'appli et afficher le jeu. Il est interdit de le copier,
+de le republier ou de le vendre sans l'accord écrit de son auteur.
+Police Roboto : licence SIL Open Font License 1.1.

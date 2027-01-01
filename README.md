@@ -44,7 +44,7 @@ Sur developer.apple.com, avec le compte de l'adulte responsable :
 
 ## À savoir
 
-- Ce projet n'a pas encore été construit : il a été écrit sans Mac. L'essai de l'étape 2 sert à ça.
+- Premier essai réussi le 1er janvier 2027 : construit avec Xcode 26.6, lancé sur un iPhone 17 Pro simulé.
 - L'identifiant `ch.valblanc.pisteblanche` peut être changé, mais seulement avant la première mise en
   vente, et partout à la fois (`project.yml`, `codemagic.yaml`, `outils/essai.sh`).
 - Il n'y a pas de pub dans cette version. Le jeu est déjà prévu pour en recevoir plus tard

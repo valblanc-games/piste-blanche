@@ -11,5 +11,7 @@ xcrun simctl boot "$ID" || true
 xcrun simctl bootstatus "$ID" -b
 xcrun simctl install "$ID" "$APP"
 xcrun simctl launch "$ID" ch.valblanc.pisteblanche
-sleep 45; xcrun simctl io "$ID" screenshot essai/capture-1.png
-sleep 45; xcrun simctl io "$ID" screenshot essai/capture-2.png
+xcrun simctl list devices | grep "$ID" > essai/iphone.txt
+for n in 1 2 3 4; do sleep 40; xcrun simctl io "$ID" screenshot "essai/capture-$n.png"; done
+# l'appli tourne toujours ?
+xcrun simctl spawn "$ID" launchctl list | grep pisteblanche | tee -a essai/iphone.txt

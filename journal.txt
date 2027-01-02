@@ -1,0 +1,15 @@
+14:20:54 construction avec Xcode 26.6 Build version 17F113 
+2027-01-02 14:21:46.080 appintentsmetadataprocessor[4433:18545] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+14:21:46 construction terminée, code 0
+14:21:49 iPhone simulé :     iPhone 17 Pro (CDF303BA-CCBD-4A0B-B61C-30FBBF502EE2) (Shutdown) 
+14:24:47 démarré
+outils/essai.sh: line 8:  5937 Alarm clock: 14         perl -e 'alarm shift @ARGV; exec @ARGV or exit 127' "$@"
+14:27:08 installée
+outils/essai.sh: line 8:  8092 Alarm clock: 14         perl -e 'alarm shift @ARGV; exec @ARGV or exit 127' "$@"
+14:29:28 lancée, code 142
+14:30:53 capture 1, code 0
+14:32:17 capture 2, code 0
+14:33:05 capture 3, code 0
+14:33:45 capture 4, code 0
+11345	0	UIKitApplication:ch.valblanc.pisteblanche[b2d3][rb-legacy]
+14:33:53 fin

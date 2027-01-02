@@ -1,0 +1,757 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -project PisteBlanche.xcodeproj -scheme PisteBlanche -configuration Debug -sdk iphonesimulator -destination "generic/platform=iOS Simulator" -derivedDataPath construit CODE_SIGNING_ALLOWED=NO build
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+    SDKROOT = iphonesimulator26.5
+
+2027-01-02 14:21:07.771 xcodebuild[3316:15466]  IDEDownloadableMetalToolchainCoordinator: Failed to remount the Metal Toolchain: Mount failed because of dissent: Mount is still un use. Reason: a device is (already) in use (kDAReturnBusy)
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'PisteBlanche' in project 'PisteBlanche' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/piste-blanche/piste-blanche/Ressources/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 1a162d23e1902e1413caacd69bad7a58
+Build description path: /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/XCBuildData/1a162d23e1902e1413caacd69bad7a58.xcbuilddata
+CreateBuildDirectory /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products
+    cd /Users/runner/work/piste-blanche/piste-blanche/PisteBlanche.xcodeproj
+    builtin-create-build-directory /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products
+
+ClangStatCache /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk /Users/runner/work/piste-blanche/piste-blanche/construit/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-f45c64a1807a658693f2a61704f17a36.sdkstatcache
+    cd /Users/runner/work/piste-blanche/piste-blanche/PisteBlanche.xcodeproj
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -o /Users/runner/work/piste-blanche/piste-blanche/construit/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-f45c64a1807a658693f2a61704f17a36.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex
+    cd /Users/runner/work/piste-blanche/piste-blanche/PisteBlanche.xcodeproj
+    builtin-create-build-directory /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex
+
+CreateBuildDirectory /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/piste-blanche/piste-blanche/PisteBlanche.xcodeproj
+    builtin-create-build-directory /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+WriteAuxiliaryFile /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche-b811627a813696535796550c28fe3377-VFS-iphonesimulator/all-product-headers.yaml
+    cd /Users/runner/work/piste-blanche/piste-blanche/PisteBlanche.xcodeproj
+    write-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche-b811627a813696535796550c28fe3377-VFS-iphonesimulator/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/runner/work/piste-blanche/piste-blanche/PisteBlanche.xcodeproj
+    builtin-create-build-directory /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator
+    cd /Users/runner/work/piste-blanche/piste-blanche/PisteBlanche.xcodeproj
+    builtin-create-build-directory /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator
+
+CreateBuildDirectory /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /Users/runner/work/piste-blanche/piste-blanche/PisteBlanche.xcodeproj
+    builtin-create-build-directory /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche.hmap (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    write-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche.hmap
+
+WriteAuxiliaryFile /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche.DependencyStaticMetadataFileList (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    write-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche.DependencyMetadataFileList (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    write-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-project-headers.hmap (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    write-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-own-target-headers.hmap (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    write-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-generated-files.hmap (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    write-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-all-target-headers.hmap (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    write-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-all-non-framework-target-headers.hmap (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    write-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-DebugDylibPath-normal-x86_64.txt (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    write-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-DebugDylibPath-normal-x86_64.txt
+
+WriteAuxiliaryFile /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-DebugDylibPath-normal-arm64.txt (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    write-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-DebugDylibPath-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-DebugDylibInstallName-normal-x86_64.txt (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    write-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-DebugDylibInstallName-normal-x86_64.txt
+
+WriteAuxiliaryFile /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-DebugDylibInstallName-normal-arm64.txt (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    write-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-DebugDylibInstallName-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche_const_extract_protocols.json (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    write-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche.SwiftFileList (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    write-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche.SwiftConstValuesFileList (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    write-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche.LinkFileList (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    write-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche-OutputFileMap.json (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    write-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche_const_extract_protocols.json (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    write-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche.SwiftFileList (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    write-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche.SwiftConstValuesFileList (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    write-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche.LinkFileList (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    write-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche-OutputFileMap.json (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    write-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche-OutputFileMap.json
+
+MkDir /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    /bin/mkdir -p /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app
+
+Ld /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/Binary/__preview.dylib normal arm64 (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator -F/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator -install_name @rpath/PisteBlanche.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche_dependency_info.dat -o /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/Binary/__preview.dylib
+
+Ld /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/Binary/__preview.dylib normal x86_64 (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator -F/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator -install_name @rpath/PisteBlanche.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche_dependency_info.dat -o /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/Binary/__preview.dylib
+
+MkDir /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/assetcatalog_output/unthinned (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    /bin/mkdir -p /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/assetcatalog_output/thinned (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    /bin/mkdir -p /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/piste-blanche/piste-blanche/Ressources/Assets.xcassets (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/piste-blanche/piste-blanche/Ressources/Assets.xcassets --compile /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/assetcatalog_generated_info.plist --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --minimum-deployment-target 16.0 --platform iphonesimulator --bundle-identifier ch.valblanc.pisteblanche --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CpResource /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app/www /Users/runner/work/piste-blanche/piste-blanche/www (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/piste-blanche/piste-blanche/www /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app
+
+CpResource /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app/PrivacyInfo.xcprivacy /Users/runner/work/piste-blanche/piste-blanche/Ressources/PrivacyInfo.xcprivacy (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/piste-blanche/piste-blanche/Ressources/PrivacyInfo.xcprivacy /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app
+
+CompileAssetCatalogVariant thinned /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app /Users/runner/work/piste-blanche/piste-blanche/Ressources/Assets.xcassets (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/piste-blanche/piste-blanche/Ressources/Assets.xcassets --compile /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --minimum-deployment-target 16.0 --platform iphonesimulator
+/* com.apple.actool.compilation-results */
+/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/assetcatalog_output/thinned/Assets.car
+
+
+CreateUniversalBinary /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app/__preview.dylib normal arm64\ x86_64 (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/Binary/__preview.dylib /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/Binary/__preview.dylib -output /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app/__preview.dylib
+
+SwiftDriver PisteBlanche normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name PisteBlanche -Onone @/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/piste-blanche/piste-blanche/construit/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator -F /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/piste-blanche/piste-blanche/construit/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-f45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-generated-files.hmap -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-own-target-headers.hmap -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-project-headers.hmap -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche-Swift.h -working-directory /Users/runner/work/piste-blanche/piste-blanche -experimental-emit-module-separately -disable-cmo
+
+SwiftDriver PisteBlanche normal arm64 com.apple.xcode.tools.swift.compiler (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name PisteBlanche -Onone @/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/piste-blanche/piste-blanche/construit/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator -F /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/piste-blanche/piste-blanche/construit/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-f45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-generated-files.hmap -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-own-target-headers.hmap -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-project-headers.hmap -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche-Swift.h -working-directory /Users/runner/work/piste-blanche/piste-blanche -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_SwiftConcurrencyShims-A28E5VH74H35QSVX3A22CRW0I.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/ptrcheck-491N1KCS2QAIEW30O4JQDTT5C.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/DeveloperToolsSupport-7QQ8HH1P69QG3LA9JVS3FLHON.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/ptrauth-81LROA79BV1ZUF1ALIKIDWBFC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_Builtin_float-6A7H8FWIW9BCP0VHYK5PG52X1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/SwiftShims-9FI7LUKK86BDDDMQYE07XXBZW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_Builtin_stddef-5S716WWKJI71SLVY39A70I5HD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_Builtin_stddef-56KXSX2BSIBEF4JPQEMP071EZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/ptrauth-CZ6XAA1HBRCMP0NKBTMMIJOSP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_Builtin_float-3SEKSZP1LJKI89EAAEVSCN6NA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/DeveloperToolsSupport-3FTRGP50IREVX8PCP7LAQH13I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_SwiftConcurrencyShims-5VPD1W1CUG6ZNWFIU7EMJ94P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_Builtin_stdbool-DTV8JTWSZ1J8XYREXTBH3GPFY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_AvailabilityInternal-3YWPV3BUUQ9O26H81XJV9FT2C.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_Builtin_stdarg-985GBY3T84WNVUNKN1SUZRHVF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_Builtin_stdarg-7WSXZCY1AMPA0US4FPRNGSAK8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/ptrcheck-148P656BXHKL4LB7V0C7CTH77.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_Builtin_stdbool-5X0BLW3KBVP1FWVJBBOGJ9A6Z.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/SwiftShims-EZGZUXAL5R9X8ML24Y0EI3L44.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_AvailabilityInternal-5F01ERW59UPPP77Q08YQZHOOI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_DarwinFoundation1-CAOI49OSMKL89QFCJRWZ715YD.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_DarwinFoundation1-4DWIQR85TWYKYHLEPBENCCL0W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_DarwinFoundation2-6ZOADFS3YF29VDC71T6Z9R5NZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/ExtensionFoundation-EXLCLV6FOT4ZX5HIQDGYLP5MT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_Builtin_limits-A47TPZFMAEBOUA68ER8WE5BHS.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_DarwinFoundation2-7HT89WTYF8TRH3QWF6GEZUMJB.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_Builtin_limits-2G6YO3Q8LUMM9P0PUT1EK2KV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/ExtensionFoundation-DETR2YHBO0NI1JIR3BNG17WWS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/sys_types-DN4551T9JATAHZNLHEB373IWT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_Builtin_tgmath-1NX55C5ZYP7P5Q9JLLIQT0MYG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_Builtin_tgmath-9V9PE73JDC73CWENNDQ25VCQC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_Builtin_stdint-G6SEYK0FFRMARIM7L7QOWIKV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/sys_types-66Q4GQNMVJYLWWO5HPLEPE7B1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_Builtin_stdint-D2Q8A19IBKNG53AZWJNQCC6HO.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_Builtin_stdatomic-O0W9DTYJW8A1YJD5TMZPS75P.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_DarwinFoundation3-17FQDZRMB4D5A08RUOHKTS9J1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_DarwinFoundation3-B26LRP6I32ACYPH5LV676AZBM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_Builtin_stdatomic-BSSK416UEHUO8J67WQOEM8RZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_Builtin_intrinsics-6ZK7UIEB805FZTKCC0YCQI9B.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_Builtin_intrinsics-1YTGQPHOTZ3Q4Q011MY0YBS9R.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_Builtin_inttypes-DT0C3EKN6X20PRM2OXP4UVU7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/_Builtin_inttypes-EZZTN6E7F1N5DJ8V9MRGIS9FV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/Darwin-9GJQX8LBVO20F2PPK73P60ZC2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/Darwin-9NSTYH1PZ8UA4SPH09FA883RZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/simd-XJS4E4LAE7EDRDZ51P6QRWRQ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/ObjectiveC-1WD7X9ZI1WI3NDKXUC51P4AV4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/simd-A4ILWQZI9ZPFORAH1PYZCHU8O.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/os_object-3KV6OS1WH7625NWUZOWR5QMSX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/MachO-ATXXJSB9JLPBN3FQOP5BM1N5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/os_workgroup-DPH6IYU6DIWMUG82P7ZNRQIGE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/MachO-5HIDQNDJHAN55WO9THWH5YHG6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/Dispatch-7K1Y9GDW4B9NSGLAT7XZGZ06W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/ObjectiveC-BLEDOXALCRFH5WBMD3T5675LQ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/CoreFoundation-66F5XSNBEG67QIF52Y1K8J4SE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/Spatial-9G7VZH3LEXIOHAAOXTAEO0MK1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/XPC-3VZ872CSYOWR5OPX1ESK8VTQ4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/CoreAudioTypes-9I1N7ZVOX3KGP7U5LIWOB04KJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/Spatial-2CPWYRAVC7LL2G909Z8DACYUC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/CoreGraphics-CLBBHKGRZR7FPQ3WRC0K6X317.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/CoreAudio-4WEU2UZDI9TW24B2XPTXVWRE0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/CoreServices-6P8GH92KJA5FXZB1YX1N3ILL.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/ImageIO-9JDVLEE3J7EYR4E170SXDS02A.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/CFNetwork-705CHE89Y9O4N57YS452HY71I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/os_object-3BMZQW2UKDOKMNGZOTVE8S1FK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/dnssd-5F0YPBIUX5USWU84SZVLDI4KY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/CoreText-3TICQMQL9H1MUSINNYFUM5OFR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/Security-XJCGVRHD1ALF5VKIP8HNN9VR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/os_workgroup-9RDPH1HDG8G9IVXGGX5VNBK6Y.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/os-6T1SA2OV0K6RPILDUZWPFIJFK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/Foundation-EW2B9DWHQXNSULUISZKO7U65L.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/Dispatch-115WILAJJBZV1RH24NMD2NI49.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/XPC-4LQNVYO0R1ZSR2E2ZRASQAAN6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/dnssd-F3USXP685DRR3W86638AAR0PI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/CoreFoundation-7AWLGMCQV8W7748RYOWTFFPF6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/os-B6BV8MI2V19T661BK1CU5J4ZR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/CoreGraphics-EEJL7BXL8I0UH88D82R8WWSVP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/CoreAudioTypes-4VIW3WS8UP0YZJA456KMXA611.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/Security-4TQJYRFQFDDZ351DJZY32FKSQ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/OpenGLES-3P5EJ3X8GMBXVZTTBWCRH9V03.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/CoreData-B7QXOK7O1CL4L7QGTPTSLDV57.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/UserNotifications-C68FPFNKXSMI8GK46ZT6MFQDY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/BackgroundAssets-B93RYEXA2LKPPR4HKJ32LRZKC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/OSLog-2UNOCGAO1OG667N47ULAH1R4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/CoreMIDI-B17SQQMZRZ548DZB4HLJ18RP6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/Accessibility-7Q36TO8FKCWTRE1EHOKA01E7Q.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/IOSurface-27DQL7RMU2KGN1J79BCENHPLX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/ImageIO-92OTQ2BAYDZ3SCJLUH2K1MB2K.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/UIUtilities-3GJPPS4CC7H6XF3NWVA89HMQJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/ModelIO-3NDLBL7QKN5UOXJZPEKGDY9DN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/Metal-4UF198QUXYYOYOTE4I44SL6CZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/CoreServices-C5T55WRPF5KZ8XQ1C1ZML3IYD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/CoreAudio-A8CFNFWVOOT7EOKQIWDUJR0F9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/UniformTypeIdentifiers-4D304YMEW43OFMEQ6GLB80QHQ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/Contacts-57KVQX88UH6JXCGL9AIJTIYRW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/Network-CPIAQHI85G2K2346OK6HY9CKZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/CoreTransferable-U96CE3CVRIOZYSJU6RTEP6XT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/CoreVideo-1L0I2QAE8VFSABSQ9HVT5MVR4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/DataDetection-CY0USLC7JRWHDE8MRPYELXAFM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/Symbols-6IAOEU06Q1UYJ0BEOVSWFO5JA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/LocalAuthentication-5WBX9ALINCM5UIPOEMCUGTEIK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/FileProvider-ED0DT2YA55VKTETSQ11HOM02T.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/AVRouting-5DX70HG4BZYFZ01ZBA0XAZNE8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/CoreText-8DCM9A88RZ6EAPM4UV4MIQSTW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/CoreImage-EF8OCW2LSXFT3EHHNJ6GMTQJE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/CoreMedia-A5I8ZPZNP3T6GGD2QJNZ8F5CJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/QuartzCore-68DULADM91WEX6NB7NPR3D5Q3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/CFNetwork-8NMN5NSZ8RUGP1COY6YO7299B.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/AudioToolbox-41GWAHCDYLCUAYL1ZFBQ7TCNJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/SwiftUICore-C7MAL21AO7JETLYR0CYTPPGRF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/UIKit-DFIHQHBF4ETS304GHN1VK5Q3E.pcm
+
+LinkAssetCatalog /Users/runner/work/piste-blanche/piste-blanche/Ressources/Assets.xcassets (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    builtin-linkAssetCatalog --thinned /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app --plist-output /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app/AppIcon60x60@2x.png (in target 'PisteBlanche' from project 'PisteBlanche')
+note: Emplaced /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app/AppIcon76x76@2x~ipad.png (in target 'PisteBlanche' from project 'PisteBlanche')
+note: Emplaced /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app/Assets.car (in target 'PisteBlanche' from project 'PisteBlanche')
+
+ProcessInfoPlistFile /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app/Info.plist /Users/runner/work/piste-blanche/piste-blanche/Genere/Info.plist (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    builtin-infoPlistUtility /Users/runner/work/piste-blanche/piste-blanche/Genere/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/assetcatalog_generated_info.plist -o /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app/Info.plist
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/Foundation-O7FMEP1SU7M8CGBR74MAN296.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/AVFAudio-8VMUHWMBGBKVF7W4JRTUI7QR8.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/MediaToolbox-EAL3U9T1JCZ2U7NM11JOU07NI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/AVFoundation-6G3KED9H3EYEVD9EIRPX6JN26.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/OpenGLES-B5SW98N8MGCXKGXC8H761CTDW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/CoreMIDI-2YZ491WNW6X7ISUN3N0UFNJ1L.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/DataDetection-34LL4R7QPKMGCNB1149MJL5LX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/UniformTypeIdentifiers-3BK26K4F336KP1FBEKVJNELYP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/CoreTransferable-BM39BXMOYD95NVE334YPETC8X.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/UserNotifications-9UXE6I5KKT3BHB5TRF9TJXZ65.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/Accessibility-37MAGGKXW6HBSGBR62EBDS8OI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/BackgroundAssets-EZWJ2P6JSMQG7IA840CP2NEMO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/LocalAuthentication-BJYQ8A24ICU7CI6T59EZHF536.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/OSLog-8B4CIGY7JA4M4BAA2LKC5C39C.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/WebKit-CX4CCKIXXBFD9AYUV6C2C70K.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/SwiftUI-2OCZD5WJ4AHBRAIAE8QXS0DQS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/Contacts-2OVCZSY5NYH3D9JR4FBD190N2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/CoreData-61YQQIESOH7IA61FCD911Z7G6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/FileProvider-5SKFIDTM9VS8VBKDGS17N38WL.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/StoreKit-5SS0L2PBBCHMQ35NABT0WF82G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/AudioToolbox-YB4UH17TPPUXJRLQM4Z385W5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/ReplayKit-6CO1M7SU6QXXORAVBG5Q30LP2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/Network-BVRY7DIK38NGXLORT7SGFMPWN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/IOSurface-5TB3D63JVG5BV824Y9F2RACC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/Symbols-DE05KVG89T9D9WBALEAJA6N4L.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/GameController-971MZ50P5NTQP27ILYCYEL3MM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/AVRouting-ECROHLIGVPQ4P01Z52E70H3C6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/UIUtilities-PVAZIKMY220SX0WLQR6E797S.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/Metal-E0IM82KVISBXAJTFAKP796M42.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/GLKit-D2N2B3SI4YUXFIRW0SGEHZ9PA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/ModelIO-1UF81Q96J3SAUJXI32WWGPZ0Y.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/SceneKit-EXV6B29STIUL189H8AG14V1YX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/SpriteKit-A1ZLCVCAH4C3110L3EAKZ56EA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/CoreVideo-E3P3QXUU6BS3PCXV7G3M7GEWW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/CoreMedia-7XFBSOT7SP316PWVVI88HX2EZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/CoreImage-CWG54QAS3AW1MN32ZB9VI28HV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/QuartzCore-7K6JYY6AN8WIZNTHA1QPC6ZIY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/GameplayKit-1MISLJQ01B2BU0H9NX0NX5565.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/SwiftUICore-6I9PAKWRSE9THKVDPYOIS0BEA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/GameKit-5D7Z9OZ4FYJGGS8J4ILSON9JR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/UIKit-6GA32GQR8FIGPV1QWZ3KUH3ZW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/AVFAudio-6TXGS5G9990KAR09ZAAB25VM8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/MediaToolbox-5WDRRHGH6E62QWQ9K67AHXQFQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/AVFoundation-3H54G8ZZOJIYEM496KS8KC2F7.pcm
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ PisteBlanche (in target 'PisteBlanche' from project 'PisteBlanche')
+
+EmitSwiftModule normal x86_64 (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    
+
+SwiftCompile normal x86_64 Compiling\ App.swift,\ Boutique.swift /Users/runner/work/piste-blanche/piste-blanche/Sources/App.swift /Users/runner/work/piste-blanche/piste-blanche/Sources/Boutique.swift (in target 'PisteBlanche' from project 'PisteBlanche')
+SwiftCompile normal x86_64 /Users/runner/work/piste-blanche/piste-blanche/Sources/App.swift (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/piste-blanche/piste-blanche/Sources/Boutique.swift (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    
+
+SwiftCompile normal x86_64 Compiling\ Jeu.swift /Users/runner/work/piste-blanche/piste-blanche/Sources/Jeu.swift (in target 'PisteBlanche' from project 'PisteBlanche')
+SwiftCompile normal x86_64 /Users/runner/work/piste-blanche/piste-blanche/Sources/Jeu.swift (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    
+
+SwiftCompile normal x86_64 Compiling\ GeneratedAssetSymbols.swift /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'PisteBlanche' from project 'PisteBlanche')
+SwiftCompile normal x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for PisteBlanche (in target 'PisteBlanche' from project 'PisteBlanche')
+
+SwiftDriver\ Compilation\ Requirements PisteBlanche normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name PisteBlanche -Onone @/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/piste-blanche/piste-blanche/construit/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator -F /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/piste-blanche/piste-blanche/construit/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-f45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-generated-files.hmap -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-own-target-headers.hmap -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-project-headers.hmap -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche-Swift.h -working-directory /Users/runner/work/piste-blanche/piste-blanche -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/WebKit-DT415GVETBQQILV305D0BAE9Q.pcm
+
+Copy /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.swiftmodule/x86_64-apple-ios-simulator.swiftmodule /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche.swiftmodule (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche.swiftmodule /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.swiftmodule/x86_64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.swiftmodule/x86_64-apple-ios-simulator.swiftdoc /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche.swiftdoc (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche.swiftdoc /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.swiftmodule/x86_64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.swiftmodule/x86_64-apple-ios-simulator.abi.json /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche.abi.json (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche.abi.json /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche.swiftsourceinfo (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche.swiftsourceinfo /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/GLKit-DQLQ20X5EDKAIMREYKWUPZ3YW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/StoreKit-7HCX1EGKQUVRMNR9OD9UZY55P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/SceneKit-3DGHNLPXPST0AVBHC3VOJ1B9C.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/ReplayKit-9NOZIQCJ16DCQ908F9OEU8GVG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/SwiftUI-8L8QHCPLRDUA9DOQQ1AQTAEZ1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/GameController-3V6FI5FH3SXF1J7HTI89TI48G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/SpriteKit-4VRXOS4XUECJRCN5FH0AWMTGY.pcm
+
+SwiftCompile normal x86_64 Compiling\ Pont.swift /Users/runner/work/piste-blanche/piste-blanche/Sources/Pont.swift (in target 'PisteBlanche' from project 'PisteBlanche')
+
+SwiftCompile normal x86_64 /Users/runner/work/piste-blanche/piste-blanche/Sources/Pont.swift (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/GameplayKit-6DZB4F9TU47XW88YSNPHQVV3W.pcm
+
+SwiftDriverJobDiscovery normal x86_64 Compiling App.swift, Boutique.swift (in target 'PisteBlanche' from project 'PisteBlanche')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling Jeu.swift (in target 'PisteBlanche' from project 'PisteBlanche')
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/GameKit-EI1E2L0HKV0QO552XQXABD8FG.pcm
+
+SwiftCompile normal arm64 Compiling\ Pont.swift /Users/runner/work/piste-blanche/piste-blanche/Sources/Pont.swift (in target 'PisteBlanche' from project 'PisteBlanche')
+SwiftCompile normal arm64 /Users/runner/work/piste-blanche/piste-blanche/Sources/Pont.swift (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ PisteBlanche (in target 'PisteBlanche' from project 'PisteBlanche')
+
+EmitSwiftModule normal arm64 (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    
+
+SwiftCompile normal arm64 Compiling\ App.swift,\ Boutique.swift /Users/runner/work/piste-blanche/piste-blanche/Sources/App.swift /Users/runner/work/piste-blanche/piste-blanche/Sources/Boutique.swift (in target 'PisteBlanche' from project 'PisteBlanche')
+SwiftCompile normal arm64 /Users/runner/work/piste-blanche/piste-blanche/Sources/App.swift (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    
+
+SwiftCompile normal arm64 /Users/runner/work/piste-blanche/piste-blanche/Sources/Boutique.swift (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    
+
+SwiftDriverJobDiscovery normal x86_64 Compiling Pont.swift (in target 'PisteBlanche' from project 'PisteBlanche')
+
+SwiftCompile normal arm64 Compiling\ Jeu.swift /Users/runner/work/piste-blanche/piste-blanche/Sources/Jeu.swift (in target 'PisteBlanche' from project 'PisteBlanche')
+
+SwiftCompile normal arm64 /Users/runner/work/piste-blanche/piste-blanche/Sources/Jeu.swift (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    
+
+SwiftDriverJobDiscovery normal x86_64 Compiling GeneratedAssetSymbols.swift (in target 'PisteBlanche' from project 'PisteBlanche')
+
+SwiftDriver\ Compilation PisteBlanche normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name PisteBlanche -Onone @/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/piste-blanche/piste-blanche/construit/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator -F /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/piste-blanche/piste-blanche/construit/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-f45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-generated-files.hmap -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-own-target-headers.hmap -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-project-headers.hmap -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche-Swift.h -working-directory /Users/runner/work/piste-blanche/piste-blanche -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for PisteBlanche (in target 'PisteBlanche' from project 'PisteBlanche')
+
+SwiftDriver\ Compilation\ Requirements PisteBlanche normal arm64 com.apple.xcode.tools.swift.compiler (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name PisteBlanche -Onone @/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/piste-blanche/piste-blanche/construit/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator -F /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/piste-blanche/piste-blanche/construit/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-f45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-generated-files.hmap -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-own-target-headers.hmap -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-project-headers.hmap -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche-Swift.h -working-directory /Users/runner/work/piste-blanche/piste-blanche -experimental-emit-module-separately -disable-cmo
+
+SwiftCompile normal arm64 Compiling\ GeneratedAssetSymbols.swift /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'PisteBlanche' from project 'PisteBlanche')
+SwiftCompile normal arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    
+
+SwiftMergeGeneratedHeaders /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources/PisteBlanche-Swift.h /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche-Swift.h /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche-Swift.h (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche-Swift.h -arch x86_64 /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche-Swift.h -o /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources/PisteBlanche-Swift.h
+
+SwiftDriverJobDiscovery normal arm64 Compiling Pont.swift (in target 'PisteBlanche' from project 'PisteBlanche')
+
+Copy /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche.swiftmodule (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche.swiftmodule /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche.swiftdoc (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche.swiftdoc /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche.abi.json (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche.abi.json /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche.swiftsourceinfo (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche.swiftsourceinfo /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+Ld /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/Binary/PisteBlanche.debug.dylib normal x86_64 (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator -F/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator -filelist /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche.LinkFileList -install_name @rpath/PisteBlanche.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche.swiftmodule @/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/Binary/PisteBlanche.debug.dylib
+
+SwiftDriverJobDiscovery normal arm64 Compiling Jeu.swift (in target 'PisteBlanche' from project 'PisteBlanche')
+
+SwiftDriverJobDiscovery normal arm64 Compiling App.swift, Boutique.swift (in target 'PisteBlanche' from project 'PisteBlanche')
+
+SwiftDriverJobDiscovery normal arm64 Compiling GeneratedAssetSymbols.swift (in target 'PisteBlanche' from project 'PisteBlanche')
+
+SwiftDriver\ Compilation PisteBlanche normal arm64 com.apple.xcode.tools.swift.compiler (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name PisteBlanche -Onone @/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/piste-blanche/piste-blanche/construit/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator -F /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/piste-blanche/piste-blanche/construit/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-f45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/piste-blanche/piste-blanche/construit/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-generated-files.hmap -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-own-target-headers.hmap -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-project-headers.hmap -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche-Swift.h -working-directory /Users/runner/work/piste-blanche/piste-blanche -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/Binary/PisteBlanche.debug.dylib normal arm64 (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator -F/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator -filelist /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche.LinkFileList -install_name @rpath/PisteBlanche.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche.swiftmodule @/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/Binary/PisteBlanche.debug.dylib
+
+ConstructStubExecutorLinkFileList /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-ExecutorLinkFileList-normal-x86_64.txt (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    construct-stub-executor-link-file-list /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/Binary/PisteBlanche.debug.dylib /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-ExecutorLinkFileList-normal-x86_64.txt
+note: Using stub executor library with Swift entry point. (in target 'PisteBlanche' from project 'PisteBlanche')
+
+Ld /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/Binary/PisteBlanche normal x86_64 (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios16.0-simulator -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator -F/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-DebugDylibPath-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-DebugDylibInstallName-normal-x86_64.txt -Xlinker -filelist -Xlinker /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-ExecutorLinkFileList-normal-x86_64.txt /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/Binary/PisteBlanche.debug.dylib -o /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/Binary/PisteBlanche
+
+CreateUniversalBinary /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app/PisteBlanche.debug.dylib normal arm64\ x86_64 (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/Binary/PisteBlanche.debug.dylib /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/Binary/PisteBlanche.debug.dylib -output /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app/PisteBlanche.debug.dylib
+
+ConstructStubExecutorLinkFileList /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-ExecutorLinkFileList-normal-arm64.txt (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    construct-stub-executor-link-file-list /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/Binary/PisteBlanche.debug.dylib /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'PisteBlanche' from project 'PisteBlanche')
+
+Ld /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/Binary/PisteBlanche normal arm64 (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0-simulator -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator -F/Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche-ExecutorLinkFileList-normal-arm64.txt /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/Binary/PisteBlanche.debug.dylib -o /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/Binary/PisteBlanche
+
+CreateUniversalBinary /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app/PisteBlanche normal arm64\ x86_64 (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/Binary/PisteBlanche /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/Binary/PisteBlanche -output /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app/PisteBlanche
+
+CopySwiftLibs /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app/PisteBlanche.debug.dylib --scan-folder /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app/Frameworks --scan-folder /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app/PlugIns --scan-folder /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app/SystemExtensions --scan-folder /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app/Extensions --platform iphonesimulator --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+Ignoring --strip-bitcode because --sign was not passed
+
+ExtractAppIntentsMetadata (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name PisteBlanche --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 16.0 --bundle-identifier ch.valblanc.pisteblanche --output /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app --target-triple arm64-apple-ios16.0-simulator --target-triple x86_64-apple-ios16.0-simulator --binary-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app/PisteBlanche --dependency-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche_dependency_info.dat --dependency-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche_dependency_info.dat --stringsdata-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --stringsdata-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche.SwiftFileList --source-file-list /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche.SwiftFileList --metadata-file-list /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/arm64/PisteBlanche.SwiftConstValuesFileList --swift-const-vals-list /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/Objects-normal/x86_64/PisteBlanche.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2027-01-02 14:21:46.032 appintentsmetadataprocessor[4433:18545] Starting appintentsmetadataprocessor export
+2027-01-02 14:21:46.080 appintentsmetadataprocessor[4433:18545] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+AppIntentsSSUTraining (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app/Info.plist --temp-dir-path /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/ssu --bundle-id ch.valblanc.pisteblanche --product-path /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app --extracted-metadata-path /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app/Metadata.appintents --metadata-file-list /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Intermediates.noindex/PisteBlanche.build/Debug-iphonesimulator/PisteBlanche.build/PisteBlanche.DependencyMetadataFileList --source-file /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app/Info.plist --archive-ssu-assets
+2027-01-02 14:21:46.125 appintentsnltrainingprocessor[4438:18556] Parsing options for appintentsnltrainingprocessor
+2027-01-02 14:21:46.126 appintentsnltrainingprocessor[4438:18556] Starting AppIntents SSU YAML Generation
+2027-01-02 14:21:46.133 appintentsnltrainingprocessor[4438:18556] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    builtin-RegisterExecutionPolicyException /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app
+
+Validate /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    builtin-validationUtility /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app (in target 'PisteBlanche' from project 'PisteBlanche')
+    cd /Users/runner/work/piste-blanche/piste-blanche
+    /usr/bin/touch -c /Users/runner/work/piste-blanche/piste-blanche/construit/Build/Products/Debug-iphonesimulator/PisteBlanche.app
+
+** BUILD SUCCEEDED **
+
